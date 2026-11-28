@@ -8,5 +8,6 @@
 
 
 - [价格行为四层决策体系 V0.1｜公开研究文件](research/price-action-context-v0.1/README.md) · [公开讨论与评论 #6](https://github.com/zdmor/public-lab-01/issues/6)
+- [依拉勃与福赛公开调研｜公开研究文件](research/erlab-flowsciences/README.md) · [公司总档 #9](https://github.com/zdmor/public-lab-01/issues/9) · [十轮调研 #10](https://github.com/zdmor/public-lab-01/issues/10)
 
 公开内容仅包含适合公开的摘要与证据，不放凭据、私人路径或业务敏感资料。
