@@ -1,6 +1,7 @@
 # 无管过滤柜 / 顶置称量罩调研资料总目
 
 编制日期：2026-11-28（Asia/Shanghai）。用途：通过一份总目把十轮公开调研的资料都检索到。  
+修订：2026-11-29 补列复核时读取的康斐尔 CamCarb 规格书与 Google Patents 页（未入云盘证据包，只给官方 URL），修正错字。  
 本仓库只收录 `README.md`、`INDEX.md`、`FEASIBILITY.md`。厂商 PDF、网页副本、摘录与哈希不在本仓库。  
 云盘文件夹：[依拉勃与福赛公开调研-20261128](https://drive.google.com/drive/folders/11j_OtS3c99fopEbw29_VrhDaU9BBAAyc)。可读文稿：[可行性报告](https://docs.google.com/document/d/1OJPN_KNLxK2O-wMP__S8_zJSkfco4AeM0MdJHzaf4YE/edit?usp=drivesdk)、[资料总目](https://docs.google.com/document/d/1oS_DcDEFLh6f47TKLs2lgK2muwlwguuAANN9wF5WxdY/edit?usp=drivesdk)、[说明](https://docs.google.com/document/d/1JsiRDSU8MNav38cEWkFmcERHUG2VSolY92ny0Cj9TK0/edit?usp=drivesdk)。原始证据压缩包：[01 Issue #9 公司总档证据](https://drive.google.com/file/d/1Uv_u-x53RxFO4db38qHqJqI0dYzxb4M1/view?usp=drivesdk)、[02 Issue #10 R01–R05](https://drive.google.com/file/d/10i1MndcWoRRbMCb6wDgc_HypzeTh7eL7/view?usp=drivesdk)、[03 Issue #10 R06–R10、滤芯供应商与报告文稿](https://drive.google.com/file/d/1ndsSW3-3DYvuq8yWIwyAdM4F-Cgm_ZvL/view?usp=drivesdk)。  
 下文 `archive/...` 是这些压缩包里的相对路径，不是本仓库路径。三个压缩包的划分见上一句链接标题：Issue #9、Issue #10 R01–R05、Issue #10 R06–R10 与滤芯供应商。  
@@ -21,7 +22,7 @@ GitHub 对外评论入口：[Issue #9 公司总档](https://github.com/zdmor/pub
 | `FEASIBILITY.md` | 完整可行性报告（两家分块 + 滤芯专章） | 看「产品如何做、材料与标准、专利风险、价格口径、自研准备」；不能当作施工图或合格声明 |
 | `archive/issue9-erlab-fosai-eta-research/` | Issue #9 深研原件（规格书 PDF、网页、摘录、哈希、终稿） | 核对两家身份、产品线、原材料、专利与市场的原始依据 |
 | `archive/issue10-r01-research/` … `r10` | 十轮原件、评论稿、部分招采页与计算 | 按轮次回读气流、滤芯、报告边界、价格、验收表与终稿五件套 |
-| `archive/filter-suppliers/` | 2026-11-28 新抓的康斐尔/AAF/Freudenberg/Donaldson 公开规格与中国同族专利页 | 核对流芯专章：有无成型产品、能否直接替换、中国同族号 |
+| `archive/filter-suppliers/` | 2026-11-28 新抓的康斐尔/AAF/Freudenberg/Donaldson 公开规格与中国同族专利页 | 核对滤芯专章：有无成型产品、能否直接替换、中国同族号 |
 | 各目录内 `00_SOURCES.md`、`05_SHA256_MANIFEST.txt` 或 `hashes/SHA256SUMS.txt` | 当轮来源与哈希 | 校验文件完整性；新抓哈希见 `archive/filter-suppliers/SHA256SUMS.txt` |
 
 厂商 PDF 与手册是版权材料，总目只给路径和官方 URL，不把正文再公开发布到仓库。
@@ -70,6 +71,7 @@ Issue #10 四十条评论（均为 2026-11-27，Asia/Shanghai；永久链接以 
 | SAF T FLOW 通风柜 cutsheet、Pilot Plant 册子、产品目录前页 | 另一产品线（通风柜）与公司产品家族；册子称 11 项美国专利但未列全号 | `pdfs/FSI_Fume-Hood-Cutsheet_VER-7.22.pdf`、`FlowSciences-PilotPlantBooklet.pdf`、`flow_sciences_product_catalog.pdf` | 见 Issue #9 `00_SOURCES.md` | Issue #9 §9 |
 | Esco Ascent Max 选型手册 / 美国样本 / D 系列产品页 | 无管柜对照机 ADC-3D1（2040036）外形、风速、Nanocarb 滤芯型号与 2×10.3 kg | `archive/issue10-r01-research/` 与 r03/r04 的 Esco PDF | https://www.escolifesciences.com/products/ductless-fume-hood/ascent-max-d-series | R01、R03 Today |
 | 埃德伯格 YDNFH1000 官网规格图 | 对照机公开风量带与可选滤型；手册未取得 | `archive/issue10-r01-research/images/` 等 | https://www.idburg.com/pdetail/1376.html | R03 Today |
+| 康斐尔 CamCarb CG 美国版规格书（2112-0321）、CamCarb XG 英文版规格书（ed.1，2023-06-17） | 核对圆筒件额定风量与压降按「每 610×610 mm 16 只」计的口径，换算单只风量；见报告 4.2 | 未入证据包（2026-11-29 复核时读取） | https://www.camfil.com/dam/files/981/1226781/Product-Sheet-CamCarb-CG-ENG.pdf ；https://www.camfil.com/dam/files/14602/1330550/Product-Sheet-CamCarb-XG-EN--2023-08-22.pdf | 2026-11-29 修订 |
 
 ### 3.2 厂商宣称（官网叙述、证书列表页、未附带编号报告的测试说法）
 
@@ -126,7 +128,8 @@ SEFA 9-2026 公开文件曾在 R01/R04 保存，只用于记下试验湿度窗�
 | CN101274184B（申请号 CN200710305171.5） | 上述美国专利的中国同族授权公告。Google Patents 显示 Active，授权 2012-03-21，预计到期 2027-11-21；权利人 FIPAK。**非正式 CNIPA 原档** | `archive/filter-suppliers/pages/patent_CN101274184B.html` 与 `_en.html` | https://patents.google.com/patent/CN101274184B/zh |
 | US7766732B2、US7469977B2、USD741463S1 | 无管柜系统已因未缴年费失效；手套箱外观等须逐件看状态 | Issue #9 终稿 | 见 Issue #9 §6 |
 | US6659857B2、US6896712B2 | 福赛已到期/已失效件；后者对应 LFBC，不要直接等同 ETA | Issue #9 §9 | Google Patents 各件页面 |
-| ZL200780023483.5 等 | 中国法律状态仍待 CNIPA 原站核验 | — | 仍为 UNKNOWN |
+| US8715046B2 | US7766732B2 的美国接续案（Ductless fumehood system）；Google Patents 显示 Active，调整到期约 2028-06-05；另两件接续申请 US20160195286A1、US20190249887A1 显示 Abandoned | 未入证据包（2026-11-29 复核） | https://patents.google.com/patent/US8715046B2/en |
+| ZL200780023483.5（即 CN102113032B）及分案 CN104259170B | Google Patents 所载中国法律事件：未缴年费专利权终止（前者终止日 2021-06-25，2022-06-03 公告；后者 2023-07-07 公告）。**非正式 CNIPA 原档**，仍待原站核验 | 未入证据包（2026-11-29 复核） | https://patents.google.com/patent/CN102113032B/zh ；https://patents.google.com/patent/CN104259170B/zh |
 
 ### 3.8 我方摘录 / 计算
 
@@ -135,6 +138,7 @@ SEFA 9-2026 公开文件曾在 R01/R04 保存，只用于记下试验湿度窗�
 | 开口/风量初算 | 路线 A 在 0.50 m/s 假设下等效开口约 0.12 m²；路线 B 75 ft/min 初算约 286 m³/h vs 官方 284。公式已写明，实面积待测 | `archive/issue10-r07-research/text/opening_flow_calcs.txt`（R10 有副本） |
 | 能耗初算 | 65 W×1,760 h = 114.4 kWh/年（8 h×220 天假设）；电价 UNKNOWN，不进入费用合计 | R08/R10 计算摘录 |
 | 验收门槛摘录 | 起草验收表用，不是已合格 | `archive/issue10-r09-research/text/acceptance_criteria_extracts.txt` |
+| CamCarb 单只风量换算 | 16 只合计额定风量 ÷ 16：CG 1300 / 2600 / 3500 约 78 / 156 / 212 m³/h，XG 2600 / 3500 约 156 / 212 m³/h；等压降初算，不是本机工作点 | 报告 4.2（2026-11-29，未入证据包） |
 | 各轮 `00_SOURCES.md`、SHA256 | 追溯抓取时间与完整性 | 各 archive 子目录 |
 
 ---
@@ -148,6 +152,8 @@ SEFA 9-2026 公开文件曾在 R01/R04 保存，只用于记下试验湿度窗�
 - Freudenberg 官方 CarboPleat 产品页 + 官方 2021/2022 产品目录（经销商站同名 PDF 链返回 HTML，已隔离，不以该 HTML 作规格依据）
 - Donaldson P-AK（压缩空气元件，用于说明品类不匹配）
 - US7563301B2 与 CN101274184B 的 Google Patents 页
+
+2026-11-29 复核补读（未入证据包，只给官方 URL，见 3.1、3.7）：CamCarb CG 美国版与 XG 英文版规格书；Google Patents 的 US8715046B2、CN102113032B、CN104259170B。
 
 ---
 

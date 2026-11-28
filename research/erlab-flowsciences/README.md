@@ -1,6 +1,6 @@
 # 本包说明
 
-本包是 2026-11-28（Asia/Shanghai）整理的依拉勃（Erlab）与福赛（Flow Sciences）公开调研。本仓库 `research/erlab-flowsciences/` 只放三份自有文稿：资料总目 `INDEX.md`、完整可行性报告 `FEASIBILITY.md`（其中单独开一章写滤芯）。厂商 PDF、网页副本、摘录与哈希不进本仓库。
+本包是 2026-11-28（Asia/Shanghai）整理的依拉勃（Erlab）与福赛（Flow Sciences）公开调研。本仓库 `research/erlab-flowsciences/` 只放三份自有文稿：本说明 `README.md`、资料总目 `INDEX.md`、完整可行性报告 `FEASIBILITY.md`（其中单独开一章写滤芯）。厂商 PDF、网页副本、摘录与哈希不进本仓库。
 
 报告把两家按产品类别分成两大块独立书写（无管化学过滤柜 vs 顶置称量/密闭罩），并说明若改用康斐尔（Camfil）或其他供应商滤芯应如何准备；不声称已可打样，也不声称已按某标准合格。
 
