@@ -1,16 +1,18 @@
 # 无管过滤柜 / 顶置称量罩调研资料总目
 
 编制日期：2026-11-28（Asia/Shanghai）。用途：通过一份总目把十轮公开调研的资料都检索到。  
-云盘位置（账户 dingzhai62@gmail.com）：[依拉勃与福赛公开调研-20261128](https://drive.google.com/drive/folders/11j_OtS3c99fopEbw29_VrhDaU9BBAAyc)。可读文稿：[可行性报告](https://docs.google.com/document/d/1OJPN_KNLxK2O-wMP__S8_zJSkfco4AeM0MdJHzaf4YE/edit?usp=drivesdk)、[资料总目](https://docs.google.com/document/d/1oS_DcDEFLh6f47TKLs2lgK2muwlwguuAANN9wF5WxdY/edit?usp=drivesdk)、[说明](https://docs.google.com/document/d/1JsiRDSU8MNav38cEWkFmcERHUG2VSolY92ny0Cj9TK0/edit?usp=drivesdk)。原始证据压缩包：[01 Issue #9 公司总档证据](https://drive.google.com/file/d/1Uv_u-x53RxFO4db38qHqJqI0dYzxb4M1/view?usp=drivesdk)、[02 Issue #10 R01–R05](https://drive.google.com/file/d/10i1MndcWoRRbMCb6wDgc_HypzeTh7eL7/view?usp=drivesdk)、[03 Issue #10 R06–R10、滤芯供应商与报告文稿](https://drive.google.com/file/d/1ndsSW3-3DYvuq8yWIwyAdM4F-Cgm_ZvL/view?usp=drivesdk)。  
-GitHub 对外评论入口：[Issue #9 公司总档](https://github.com/zdmor/public-lab-01/issues/9#issuecomment-7194260136)、[Issue #10 十轮调研](https://github.com/zdmor/public-lab-01/issues/10)、[R10 Cue 十轮总评](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7206176821)。  
-本包本地根目录：`/workspace/ductless-hood-feasibility-20261128/`。  
-旧工作目录未删除：`/workspace/erlab-fosai-eta-research/`、`/workspace/issue10-r01-research/` … `/workspace/issue10-r10-research/`。`archive/` 是它们的整理副本，另加本轮新抓的 `archive/filter-suppliers/`。
+本仓库只收录 `README.md`、`INDEX.md`、`FEASIBILITY.md`。厂商 PDF、网页副本、摘录与哈希不在本仓库。  
+云盘文件夹：[依拉勃与福赛公开调研-20261128](https://drive.google.com/drive/folders/11j_OtS3c99fopEbw29_VrhDaU9BBAAyc)。可读文稿：[可行性报告](https://docs.google.com/document/d/1OJPN_KNLxK2O-wMP__S8_zJSkfco4AeM0MdJHzaf4YE/edit?usp=drivesdk)、[资料总目](https://docs.google.com/document/d/1oS_DcDEFLh6f47TKLs2lgK2muwlwguuAANN9wF5WxdY/edit?usp=drivesdk)、[说明](https://docs.google.com/document/d/1JsiRDSU8MNav38cEWkFmcERHUG2VSolY92ny0Cj9TK0/edit?usp=drivesdk)。原始证据压缩包：[01 Issue #9 公司总档证据](https://drive.google.com/file/d/1Uv_u-x53RxFO4db38qHqJqI0dYzxb4M1/view?usp=drivesdk)、[02 Issue #10 R01–R05](https://drive.google.com/file/d/10i1MndcWoRRbMCb6wDgc_HypzeTh7eL7/view?usp=drivesdk)、[03 Issue #10 R06–R10、滤芯供应商与报告文稿](https://drive.google.com/file/d/1ndsSW3-3DYvuq8yWIwyAdM4F-Cgm_ZvL/view?usp=drivesdk)。  
+下文 `archive/...` 是这些压缩包里的相对路径，不是本仓库路径。三个压缩包的划分见上一句链接标题：Issue #9、Issue #10 R01–R05、Issue #10 R06–R10 与滤芯供应商。  
+GitHub 对外评论入口：[Issue #9 公司总档](https://github.com/zdmor/public-lab-01/issues/9#issuecomment-7194260136)、[Issue #10 十轮调研](https://github.com/zdmor/public-lab-01/issues/10)、[R10 Cue 十轮总评](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7206176821)。
 
 来源类型一律分列，不把营销口号写成第三方或标准保证：官方标准或公告、第三方测试、厂商技术文件、厂商宣称、招采资料、经销商目录/经销商宣称、我方摘录/计算。Google Patents 法律状态标注为「官方专利库（经 Google Patents）」，不替代 USPTO/CNIPA 登记原档。
 
 ---
 
 ## 1. 本包里有什么、能干什么用
+
+本仓库文件只有表中前三行。`archive/` 各行在云盘证据压缩包内，不能在 GitHub 上打开。
 
 | 文件或目录 | 是什么 | 能干什么用 |
 | --- | --- | --- |
@@ -29,11 +31,11 @@ GitHub 对外评论入口：[Issue #9 公司总档](https://github.com/zdmor/pub
 ## 2. 怎么找到对应的 GitHub 评论
 
 Issue #9 终稿（2026-11-26）：https://github.com/zdmor/public-lab-01/issues/9#issuecomment-7194260136  
-本地稿：`archive/issue9-erlab-fosai-eta-research/06_ISSUE9_COMMENT_FINAL.md`
+证据包内终稿（不在本仓库）：`archive/issue9-erlab-fosai-eta-research/06_ISSUE9_COMMENT_FINAL.md`。公开文本见上一行 Issue #9 评论。
 
 Issue #10 四十条评论（均为 2026-11-27，Asia/Shanghai；永久链接以 R10 Cue 表为准）：
 
-| 轮次 | Today | 灵光 | Muse | Cue | 本地评论稿 |
+| 轮次 | Today | 灵光 | Muse | Cue | 证据包内评论稿 |
 | --- | --- | --- | --- | --- | --- |
 | R01 | [7204846515](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204846515) | [7204847500](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204847500) | [7204848478](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204848478) | [7204849724](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204849724) | `archive/issue10-r01-research/comments/` |
 | R02 | [7204955838](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204955838) | [7204957111](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204957111) | [7204958147](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204958147) | [7204959335](https://github.com/zdmor/public-lab-01/issues/10#issuecomment-7204959335) | `archive/issue10-r02-research/comments/` |
@@ -54,7 +56,7 @@ Issue #10 四十条评论（均为 2026-11-27，Asia/Shanghai；永久链接以 
 
 这些是「厂商已写入的规格或手册要求」，不是第三方型式合格，也不是合同自动保证（391 V08_2026 页脚写明 Technical data are not contractual）。
 
-| 资料 | 能干什么用 | 本地路径 | 官方原件 URL | 主要评论 |
+| 资料 | 能干什么用 | 证据包内路径 | 官方原件 URL | 主要评论 |
 | --- | --- | --- | --- | --- |
 | Captair 391 Smart TDS V08_2026 | 锁定路线 A 的风量、面风速、功耗、滤柱数、材料与引用标准 | `archive/issue9-erlab-fosai-eta-research/pdfs/erlab_technical_datasheet_newsmart_391_EN.pdf`（`erlab_tds_391_EN.pdf` 为同件副本） | https://www.erlab.com/wp-content/uploads/2025/06/technical_datasheet_newsmart_391_EN.pdf | Issue #9；R10 Today |
 | 同系列 NewSmart 规格书：321、392、481、483、633、714；储药柜 632B、834、1634；Bio 321/391；Flow 483；Chemtrap H/V；Halo 2021/2022 | 看依拉勃产品线如何分段、风量与功耗对照；632 通风柜规格书 404，未下载 | 上述目录 `pdfs/erlab_tds_*.pdf` 与 `text/` | 国际站 2025/06 路径，见该目录 `00_SOURCES.md` | Issue #9 §2 |
@@ -71,9 +73,9 @@ Issue #10 四十条评论（均为 2026-11-27，Asia/Shanghai；永久链接以 
 
 ### 3.2 厂商宣称（官网叙述、证书列表页、未附带编号报告的测试说法）
 
-| 资料 | 能干什么用 | 本地 / URL | 限制 |
+| 资料 | 能干什么用 | 证据包内路径 / URL | 限制 |
 | --- | --- | --- | --- |
-| 依拉勃中国公司页、检测报告页、证书页、专利对照页 | 中国主体自称、中文站额外标准编号（JG/T 385、SEFA 9、ASHRAE 110:1995）、机构名单 | https://www.erlab.com.cn/the-erlab-company/ ；https://www.erlab.com.cn/tests-reports/ ；https://www.erlab.com.cn/certificates/ ；https://www.erlab.com/patents ；本地 Issue #9 `pages/` | JG/T 等编号未出现在已读英文 391 TDS，须另证。证书页未见可下载、带报告编号的独立 PDF |
+| 依拉勃中国公司页、检测报告页、证书页、专利对照页 | 中国主体自称、中文站额外标准编号（JG/T 385、SEFA 9、ASHRAE 110:1995）、机构名单 | https://www.erlab.com.cn/the-erlab-company/ ；https://www.erlab.com.cn/tests-reports/ ；https://www.erlab.com.cn/certificates/ ；https://www.erlab.com/patents ；证据包内 Issue #9 `pages/` | JG/T 等编号未出现在已读英文 391 TDS，须另证。证书页未见可下载、带报告编号的独立 PDF |
 | eGuard 远程监控（中国产品页） | 仅记录厂商联网报警宣称 | https://www.erlab.com.cn/ductless-fume-hood/ | 未实读 App 或用户手册 |
 | ETA cutsheet「替代粉末测试可低于 1 μg/m³」 | 系列宣称+SOP 脚注 | VER 7.22 | 报告机构、编号、工况 UNKNOWN，不是 ETA363024 带编号报告 |
 | 福赛 Our Story 的 ISO 9001:2015、中国站 SMEPAC 介绍 | 质量体系与方法介绍 | https://flowsciences.com/our-story/ ；https://www.flowsciences.com.cn/ | 证书编号未核；中国站外链 PDF 曾 403 |
@@ -84,13 +86,13 @@ Issue #10 四十条评论（均为 2026-11-27，Asia/Shanghai；永久链接以 
 | 资料 | 能干什么用 | 位置 | 限制 |
 | --- | --- | --- | --- |
 | 锁定机（391 Smart、ETA363024，以及对照用的 ADC-3D1、YDNFH1000）带编号、可下载的第三方型式报告 | 本项目检索结果为 **0 份** | — | 不得用相邻报告替代 |
-| Intertek 带编号报告 | 仅 Flex M391（2010）或 GFH 原型（2008）的相邻参考 | 见 R06 Today 本地摘录 | 受试机不是 V08_2026 的 391 Smart |
+| Intertek 带编号报告 | 仅 Flex M391（2010）或 GFH 原型（2008）的相邻参考 | 见 R06 Today 评论 | 受试机不是 V08_2026 的 391 Smart |
 | 2016 自签密闭证书 | 点名 Captair 391 Smart，但试验时须接管，且只做 EN 14175-3 前 6 分钟 | R06 / R10 Muse | **禁止**作为室内循环密闭合格依据 |
 | 同日过滤证书 | 受试机为 321 Smart | 同上 | 克数不是 391 保证 |
 
 ### 3.4 招采资料
 
-| 资料 | 口径 | 本地路径 | 官方或转载 URL | 评论 |
+| 资料 | 口径 | 证据包内路径 | 官方或转载 URL | 评论 |
 | --- | --- | --- | --- | --- |
 | 五邑大学通风系统设备采购，项目号 M4400000707524710001，结果日 2024-08-06 | **招采资料（经第三方转载）**：无管道通风柜品牌依拉勃，2 套，单价 81,821.23 元。标题「632 SMART」待核，分项报价表未取得 | R03 保存页 | https://www.antpedia.com/instrument/17872/price/131562.html | Issue #9、R03/R06 |
 | 山西医药学院 1499002025AGK04133 | **已核官方成交，非锁定型号**：YJC-GW800，4×24,400 元。不是依拉勃/福赛 | `archive/issue10-r03-research/text/sxum_23397.txt` | https://www.sxum.edu.cn/info/1011/23397.htm | R03、R10 灵光 |
@@ -101,7 +103,7 @@ Issue #10 四十条评论（均为 2026-11-27，Asia/Shanghai；永久链接以 
 
 ### 3.5 经销商目录 / 经销商宣称
 
-| 资料 | 口径 | 本地 | URL | 限制 |
+| 资料 | 口径 | 证据包内路径 | URL | 限制 |
 | --- | --- | --- | --- | --- |
 | Jeulin / Le Laborantin 配置表 791855 等 | **目录价**（法国教学渠道，Sur commande，滤芯未含） | `archive/issue10-r08-research/pages/jeulin_pr323316.html` 及 GF4 各页 | https://jeulin.com/lelaborantin_fr/pr-323316.html ；滤芯页见 R08 `00_SOURCES.md` | 不是成交价、不是中国到岸价、不是打样造价。791855 独立商品页曾 404 |
 | 已下架 792770（391+AS 打包 4,287 €） | 历史目录对照 | `pages/jeulin_792770.html` | https://jeulin.com/jeulin_en/792770.html | 不得作现行可下单价 |
@@ -118,7 +120,7 @@ SEFA 9-2026 公开文件曾在 R01/R04 保存，只用于记下试验湿度窗�
 
 ### 3.7 官方专利库（经 Google Patents）
 
-| 专利 | 能干什么用 | 本地（本轮或 Issue #9） | URL |
+| 专利 | 能干什么用 | 证据包内路径 | URL |
 | --- | --- | --- | --- |
 | US7563301B2 | 滤芯颗粒填料开孔稳定结构；Google Patents 显示 Active，调整到期约 2027-09-05；权利人 FIPAK | `archive/filter-suppliers/pages/patent_US7563301B2.html` | https://patents.google.com/patent/US7563301B2/en |
 | CN101274184B（申请号 CN200710305171.5） | 上述美国专利的中国同族授权公告。Google Patents 显示 Active，授权 2012-03-21，预计到期 2027-11-21；权利人 FIPAK。**非正式 CNIPA 原档** | `archive/filter-suppliers/pages/patent_CN101274184B.html` 与 `_en.html` | https://patents.google.com/patent/CN101274184B/zh |
@@ -128,7 +130,7 @@ SEFA 9-2026 公开文件曾在 R01/R04 保存，只用于记下试验湿度窗�
 
 ### 3.8 我方摘录 / 计算
 
-| 资料 | 能干什么用 | 本地 |
+| 资料 | 能干什么用 | 证据包内路径 |
 | --- | --- | --- |
 | 开口/风量初算 | 路线 A 在 0.50 m/s 假设下等效开口约 0.12 m²；路线 B 75 ft/min 初算约 286 m³/h vs 官方 284。公式已写明，实面积待测 | `archive/issue10-r07-research/text/opening_flow_calcs.txt`（R10 有副本） |
 | 能耗初算 | 65 W×1,760 h = 114.4 kWh/年（8 h×220 天假设）；电价 UNKNOWN，不进入费用合计 | R08/R10 计算摘录 |
@@ -151,8 +153,9 @@ SEFA 9-2026 公开文件曾在 R01/R04 保存，只用于记下试验湿度窗�
 
 ## 5. 哈希与副本说明
 
+下列清单都在云盘证据压缩包内，不在本仓库。若校验，以压缩包内各子目录原清单为准。
+
 - Issue #9 原清单：`archive/issue9-erlab-fosai-eta-research/05_SHA256_MANIFEST.txt`
 - 各轮：`archive/issue10-r0X-research/05_SHA256_MANIFEST.txt` 或 `hashes/SHA256SUMS.txt`（R07 无独立哈希文件，体量很小，主要为评论稿与计算文本）
 - 本轮新抓：`archive/filter-suppliers/SHA256SUMS.txt`
-- `archive/` 为复制，不删除旧目录。若校验，以各子目录原清单为准。
-- 云盘文件夹：[依拉勃与福赛公开调研-20261128](https://drive.google.com/drive/folders/11j_OtS3c99fopEbw29_VrhDaU9BBAAyc)（账户 dingzhai62@gmail.com）
+- 云盘文件夹：[依拉勃与福赛公开调研-20261128](https://drive.google.com/drive/folders/11j_OtS3c99fopEbw29_VrhDaU9BBAAyc)
