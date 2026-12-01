@@ -21,6 +21,7 @@ GitHub 对外评论入口：[Issue #9 公司总档](https://github.com/zdmor/pub
 | `README.md` | 三句话导读 | 快速说明本包性质与边界 |
 | `INDEX.md` | 本总目 | 按来源类型与主题检索资料现在在哪里 |
 | `FEASIBILITY.md` | 完整可行性报告（两家分块 + 滤芯专章） | 看「产品如何做、材料与标准、专利风险、价格口径、自研准备」；不能当作施工图或合格声明 |
+| `SECOND_PHASE_P1-P7.md` | 第二阶段 P1–P7 事实底稿（产品架构、滤芯结构与材料、测试标准、压降与检测报告、滤芯来源与替代、专利、国产对照） | 看 Issue #16 各阶段的已核事实、UNKNOWN 与缺口；不含价格、预算或专利法律结论 |
 | `comments/issue-9/06_ISSUE9_COMMENT_FINAL.md` | Issue #9 已发布终稿评论正文 | 在本仓库阅读这条公开评论；永久链接见第 2 节 |
 | `comments/issue-10/r01/` … `r10/` | Issue #10 已发布评论正文，每轮四条：Today、灵光、Muse、Cue | 按轮次与轨道回读公开评论；本仓库路径见第 2 节 |
 | `comments/issue-13/` | Issue #13 已发布评论正文：R11–R30、SUMMARY、prep-list | 按单条评论流回读；本仓库路径见第 2 节 |
